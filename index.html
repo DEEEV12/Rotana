@@ -223,7 +223,7 @@ $("#f").addEventListener("submit",e=>{
  window.open(wa(m),"_blank","noopener");
 });
 const G=$("#gal"),LB=$("#lb");
-for(let i=1;i<=10;i++){const b=document.createElement("button");b.setAttribute("aria-label","Rotana+ "+i);b.innerHTML=`<img src="${i}.webp" alt="Rotana+ ${i}" loading="lazy" width="800" height="1000">`;b.firstChild.onerror=e=>e.target.style.display="none";b.onclick=()=>{LB.firstChild.src=i+".webp";LB.classList.add("on")};G.append(b)}
+for(let i=1;i<=10;i++){const b=document.createElement("button");b.setAttribute("aria-label","Rotana+ "+i);b.innerHTML=`<img src="${i}.webP" alt="Rotana+ ${i}" loading="lazy" width="800" height="1000">`;b.firstChild.onerror=e=>e.target.style.display="none";b.onclick=()=>{LB.firstChild.src=i+".webP";LB.classList.add("on")};G.append(b)}
 LB.onclick=()=>LB.classList.remove("on");
 document.addEventListener("keydown",e=>e.key=="Escape"&&LB.classList.remove("on"));
 $("#dt").min=new Date().toISOString().slice(0,10);
